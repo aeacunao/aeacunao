@@ -58,6 +58,10 @@ Software architecture · EF Core migrations · Applied AI
 
 Open to learning opportunities and collaborations in **data analysis** and **backend development**.
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/andres-acuna-ovalle/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 ---
 
 <details>
