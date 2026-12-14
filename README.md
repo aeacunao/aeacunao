@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Andrés 👋</h1>
 
 <p align="center">
-  <b>Systems Engineering student · Data analysis & Power BI · C# / .NET backend</b><br>
+  <b>Systems Engineer · Data analysis & Power BI · C# / .NET backend</b><br>
   📍 Colombia
 </p>
 
@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About me
 
-- 🎓 Systems Engineering student (UNAD) and Technologist in Analysis and Development of Information Systems (SENA)
+- 🎓 Systems Engineer (UNAD, 2026) and Technologist in Analysis and Development of Information Systems (SENA)
 - 🔐 2+ years in **Identity and Access Management** at Holcim (2023 - 2026), working with teams across Latin America
 - 📊 Certified in **Power BI** and Business Intelligence
 - 🏗️ Learning **clean architecture** (DDD, ports and adapters) and unit testing
@@ -67,6 +67,6 @@ Open to learning opportunities and collaborations in **data analysis** and **bac
 <details>
 <summary>🇪🇸 Resumen en español</summary>
 
-Soy estudiante de Ingeniería de Sistemas en Colombia, con más de 2 años de experiencia en Gestión de Identidades y Accesos (IAM) en Holcim. Estoy certificado en Power BI y Business Intelligence. Trabajo en análisis de datos y desarrollo backend con C# y .NET.
+Soy Ingeniero de Sistemas (UNAD) en Colombia, con más de 2 años de experiencia en Gestión de Identidades y Accesos (IAM) en Holcim. Estoy certificado en Power BI y Business Intelligence. Trabajo en análisis de datos y desarrollo backend con C# y .NET.
 
 </details>
